@@ -1,0 +1,22 @@
+{
+  "name": "http_path",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "arduino",
+    "node",
+    "javascript"
+  ],
+  "author": "mario",
+  "license": "MIT",
+  "description": "comunicação web com arduino e protocolo http",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "readline": "^1.3.0",
+    "serialport": "^13.0.0"
+  }
+}
